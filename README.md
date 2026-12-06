@@ -22,15 +22,7 @@ Applying MatrixBound to infrastructure configuration and delivery: permissions, 
 
 [Adapted Cloud / DevSecOps workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#cloud-security-devsecops)
 
-## 3. Azure Security
-
-An Azure-specific adaptation for identities, RBAC, resource access and network restrictions. **Planned work.**
-
-**Identity & resource → access rule → allowed/denied requests → actual access result → regression.**
-
-[Adapted Azure workflow](https://github.com/Keedz1Off/MatrixBound/blob/main/docs/AREAS.en.md#azure-security)
-
-## 4. AppSec / AI-agent Security
+## 3. AppSec / AI-agent Security
 
 Applying MatrixBound to API authorization, tool permissions, shared state and resource lifecycles.
 
