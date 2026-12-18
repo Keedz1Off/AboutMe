@@ -4,7 +4,7 @@
 
 I investigate permissions, tool calls, shared state and resource lifecycles through controlled experiments. AI helps with source review and test planning; I check its suggestions against code and observations.
 
-**[MatrixBound Demo](demos/MatrixBound-demo/README.md)** shows how I test security rules with small, repeatable experiments.
+**[MatrixBound Demo](https://github.com/Keedz1Off/MatrixBound-demo)** shows how I test security rules with small, repeatable experiments.
 
 ## 1. Programming Practice
 
@@ -26,11 +26,11 @@ Applying MatrixBound to API authorization, tool permissions, shared state and re
 
 **Application boundary → invariant → normal/negative scenarios → response & side effects → evidence → regression.**
 
-[Public case studies](demos/MatrixBound-demo/README.md#case-studies)
+[Public case studies](https://github.com/Keedz1Off/MatrixBound-demo#case-studies)
 
-- **[FastMCP / MCP SDK](demos/fastmcp-case-demo/README.md)** — reproduced a known client error-handling bug and checked a proposed upstream fix. No authorization bypass demonstrated.
-- **[Browser Use](demos/browser-use-case-demo/README.md)** — the tool reported a navigation block while the owned receiver recorded a request. Direct tool test; no proven model-driven SSRF chain.
-- **[Learn with GenAI](demos/genai-lifecycle-demo/README.md)** — investigated retained SQLite connections and workers; checked a local cleanup patch with the same nine regression tests. An application defect, not a LangGraph library finding.
+- **[FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-case-demo)** — reproduced a known client error-handling bug and checked a proposed upstream fix. No authorization bypass demonstrated.
+- **[Browser Use](https://github.com/Keedz1Off/browser-use-case-demo)** — the tool reported a navigation block while the owned receiver recorded a request. Direct tool test; no proven model-driven SSRF chain.
+- **[Learn with GenAI](https://github.com/Keedz1Off/genai-lifecycle-demo)** — investigated retained SQLite connections and workers; checked a local cleanup patch with the same nine regression tests. An application defect, not a LangGraph library finding.
 
 The public summaries describe the observed results and the scope of each check.
 
