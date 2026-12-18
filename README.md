@@ -1,45 +1,29 @@
 ![Stefan Somin — AppSec and AI-agent security](assets/profile-header.svg)
 
-`Python` · `pytest` · `GitHub Actions`
+I build repeatable security checks for AI agents and APIs. I define what should happen, compare it with the application's behavior, and use CI to run the checks after changes.
 
-I investigate permissions, tool calls, shared state and resource lifecycles through controlled experiments. AI helps with source review and test planning; I check its suggestions against code and observations.
-
-**[MatrixBound Demo](https://github.com/Keedz1Off/MatrixBound-demo)** shows how I test security rules with small, repeatable experiments.
+[Run the FastMCP demo](https://github.com/Keedz1Off/fastmcp-case-demo) · [See the passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50319572222) · [Browse MatrixBound](https://github.com/Keedz1Off/MatrixBound-demo)
 
 ## 1. Programming Practice
 
-My practice writing Python security tests: fixtures, assertions, error paths and regression checks. The repository provides the starting structure for exercises I will write myself.
-
-**Rule → test → assertion → regression.**
-
-[Practice repository](https://github.com/Keedz1Off/programming-practice) · [Testing practice](demos/MatrixBound-demo/README.md#programming-practice)
+I use Python to check client responses and whether a tool ran. The FastMCP demo tests both outcomes with a real client and server. [Python tests](https://github.com/Keedz1Off/fastmcp-case-demo/blob/main/test_demo.py) · [Practice notes](https://github.com/Keedz1Off/programming-practice)
 
 ## 2. Cloud Security / DevSecOps
 
-Applying MatrixBound to infrastructure configuration and delivery: permissions, network boundaries, secrets and deployment checks. **Planned work; the infrastructure lab is a README placeholder.**
+The FastMCP checks run in GitHub Actions. I plan to adapt the workflow to infrastructure permissions and network rules. [Workflow code](https://github.com/Keedz1Off/fastmcp-case-demo/blob/main/.github/workflows/checks.yml)
 
-**Configuration / plan → security rule → isolated scenario → observed access or network effect → CI gate.**
+## 3. AppSec / AI-agent security
 
-## 3. AppSec / AI-agent Security
+- **FastMCP SDK.** I ran a regression check against the original SDK and an upstream proposal. The proposal delivered the expected error within the two-second observation window. [Case study](https://github.com/Keedz1Off/fastmcp-case-demo#case-study)
+- **FastAPI.** Ten tests passed on the baseline. The same suite detected all five faults seeded in the test app. [Mutation benchmark](https://github.com/Keedz1Off/fastapi-mutation-demo)
+- **Browser Use, LangGraph, and Learn with GenAI.** I investigated navigation outcomes, state consistency, and resource cleanup in controlled environments. [Case studies](https://github.com/Keedz1Off/MatrixBound-demo#case-studies)
 
-Applying MatrixBound to API authorization, tool permissions, shared state and resource lifecycles.
+AI assists with review and implementation. The FastMCP demo publishes the checks and the CI result so you can verify the behavior directly.
 
-**Application boundary → invariant → normal/negative scenarios → response & side effects → evidence → regression.**
-
-[Public case studies](https://github.com/Keedz1Off/MatrixBound-demo#case-studies)
-
-- **[FastMCP / MCP SDK](https://github.com/Keedz1Off/fastmcp-case-demo)** — reproduced a known client error-handling bug and checked a proposed upstream fix. No authorization bypass demonstrated.
-- **[Browser Use](https://github.com/Keedz1Off/browser-use-case-demo)** — the tool reported a navigation block while the owned receiver recorded a request. Direct tool test; no proven model-driven SSRF chain.
-- **[Learn with GenAI](https://github.com/Keedz1Off/genai-lifecycle-demo)** — investigated retained SQLite connections and workers; checked a local cleanup patch with the same nine regression tests. An application defect, not a LangGraph library finding.
-
-The public summaries describe the observed results and the scope of each check.
-
-Earlier Web3 work: **[Voxel Bench SR-01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study/blob/main/GUIDE.md)** — publicly acknowledged recipe-authorship finding, fixed upstream; current deployment was not revalidated here. [Web3 collection](https://github.com/Keedz1Off/web3-security-portfolio).
-
-[Credits and influences](demos/MatrixBound-demo/README.md#credits), including Sera5imSec
+[Earlier Web3 work](https://github.com/Keedz1Off/web3-security-portfolio) · [Credits and influences](https://github.com/Keedz1Off/MatrixBound-demo#credits)
 
 ## Contact
 
-Based in **Lleida, Spain**. Available for paid remote project work, up to **20 hours/week**.
+Lleida, Spain · Available for paid remote projects up to 20 hours/week.
 
-[Email](mailto:keedzyone@gmail.com) · [Telegram](https://t.me/ETHkeedz1) · [GitHub](https://github.com/Keedz1Off)
+[Email](mailto:keedzyone@gmail.com) · [Telegram](https://t.me/ETHkeedz1) · [GitHub profile](https://github.com/Keedz1Off)
