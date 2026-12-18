@@ -2,7 +2,7 @@
 
 I build repeatable security checks for AI agents and APIs. I define what should happen, compare it with the application's behavior, and use CI to run the checks after changes.
 
-[Run the FastMCP demo](https://github.com/Keedz1Off/fastmcp-case-demo) · [See the passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50319572222) · [Browse MatrixBound](https://github.com/Keedz1Off/MatrixBound-demo)
+[Run the FastMCP case study demo](https://github.com/Keedz1Off/fastmcp-case-demo) · [See the passing CI run](https://github.com/Keedz1Off/fastmcp-case-demo/actions/runs/50324066469) · [Browse the MatrixBound case studies](https://github.com/Keedz1Off/MatrixBound-demo)
 
 ## 1. Programming Practice
 
